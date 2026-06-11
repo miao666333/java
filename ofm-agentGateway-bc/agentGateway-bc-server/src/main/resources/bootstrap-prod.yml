@@ -1,6 +1,13 @@
+spring:
+  cloud:
+    nacos:
+      username: nacos
+      password: xjkedaguochuangdxddzx2022
+
 ofm:
   nacos:
-    server-addr: 192.168.83.99:8848
-    namespace: OFM-YD-V220
-    group: OFM-YD-V220
-
+    server-addr: 20.2.12.4:30410
+    namespace: XJ_IDC_V2
+    group: IDC3-0-0_dev
+mybatis-plus:
+  mapper-locations: classpath*:/mapper/mysql/**/*.xml

@@ -1,13 +1,24 @@
-ofm:
-  nacos:
-    server-addr: 192.168.58.66:8848
-    namespace: OFM-YD-V450-DEV
-    group: OFM-YD-V450-DEV
-# nacos的账号密码
+
 spring:
   cloud:
     nacos:
       username: nacos
-      password: opcpez!@#lopx123qbttxpse
+      password: XjDDzxNacosTest0831
+#mybatis-plus:
+#  mapper-locations: classpath*:/mapper/mysql/**/*.xml
+
+#ofm:
+#  nacos:
+#    server-addr: 20.2.12.4:30410
+#    namespace: XJ_IDC_V2
+#    group: IDC3-0-0_dev
+#mybatis-plus:
+#  mapper-locations: classpath*:/mapper/mysql/**/*.xml
+
+ofm:
+  nacos:
+    server-addr: 135.224.181.230:30589
+    namespace: XJ_IDC_V2
+    group: IDC3-0-0_dev
 mybatis-plus:
   mapper-locations: classpath*:/mapper/mysql/**/*.xml

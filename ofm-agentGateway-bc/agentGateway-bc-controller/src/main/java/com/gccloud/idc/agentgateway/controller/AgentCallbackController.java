@@ -14,7 +14,7 @@ import org.springframework.web.bind.annotation.RestController;
  * 主智能体异步回调接收接口。
  */
 @RestController
-@RequestMapping("/api/agent/callback")
+@RequestMapping("/api")
 public class AgentCallbackController {
 
     private final CallbackService callbackService;
@@ -29,7 +29,7 @@ public class AgentCallbackController {
      * @param requestJson 回调请求体
      * @return 固定确认结构
      */
-    @PostMapping
+    @PostMapping("/agent/callback")
     public ResponseEntity<CallbackAckResponse> receiveCallback(@RequestBody JSONObject requestJson) {
         try {
             return ResponseEntity.ok(callbackService.handle(requestJson));

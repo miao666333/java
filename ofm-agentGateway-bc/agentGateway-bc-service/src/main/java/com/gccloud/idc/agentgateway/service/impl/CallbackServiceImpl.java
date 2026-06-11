@@ -26,7 +26,6 @@ public class CallbackServiceImpl implements CallbackService {
 
     private static final String BIZ_TYPE_INSTANT_MESSAGING = "instant_messaging";
     private static final String REDIS_KEY_PREFIX = "SZYG_AGNET_";
-    private static final String STREAMING_CONTENT = "STREAMING_CONTENT_";
     private static final String SZYG_COMMAND_TYPE = "SZYG_COMMAND_TYPE_";
 
     @Resource
