@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <artifactId>ofm-agentGateway-bc</artifactId>
+        <groupId>com.gccloud.idc</groupId>
+        <version>4.5.5-yd-SNAPSHOT</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+
+    <artifactId>agentGateway-bc-feign-api</artifactId>
+
+    <properties>
+        <maven.compiler.source>8</maven.compiler.source>
+        <maven.compiler.target>8</maven.compiler.target>
+
+        <!-- 综调基础包版本 -->
+        <gcversion>4.5.5-yd-SNAPSHOT</gcversion>
+        <!-- 用户中心基础包版本 -->
+        <gc.starter.version>4.5.5-yd-SNAPSHOT</gc.starter.version>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.gccloud.idc</groupId>
+            <artifactId>agentGateway-bc-common</artifactId>
+            <version>${project.parent.version}</version>
+        </dependency>
+
+        <!-- spring -->
+        <dependency>
+            <groupId>org.springframework.cloud</groupId>
+            <artifactId>spring-cloud-starter-openfeign</artifactId>
+            <version>2.2.7.RELEASE</version>
+        </dependency>
+        <!-- spring -->
+
+        <dependency>
+            <groupId>com.gccloud.idc</groupId>
+            <artifactId>api-call</artifactId>
+            <version>${gcversion}</version>
+        </dependency>
+
+        <!-- 千行 -->
+        <dependency>
+            <groupId>com.gccloud</groupId>
+            <artifactId>gc-starter-feign-filter</artifactId>
+            <version>${gc.starter.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.gccloud</groupId>
+            <artifactId>gc-starter-feign-common</artifactId>
+            <version>${gc.starter.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.gccloud</groupId>
+            <artifactId>gc-starter-common</artifactId>
+            <version>${gc.starter.version}</version>
+        </dependency>
+        <!-- 千行 -->
+    </dependencies>
+
+</project>

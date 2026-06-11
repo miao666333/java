@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>2.3.2.RELEASE</version>
+    </parent>
+    <groupId>com.gccloud.idc</groupId>
+    <artifactId>ofm-agentGateway-bc</artifactId>
+    <version>4.5.5-yd-SNAPSHOT</version>
+    <name>ofm-agentGateway-bc</name>
+    <description>ofm-agentGateway-bc</description>
+
+    <modules>
+        <module>agentGateway-bc-common</module>
+        <module>agentGateway-bc-service</module>
+        <module>agentGateway-bc-controller</module>
+        <module>agentGateway-bc-feign-api</module>
+        <module>agentGateway-bc-server</module>
+    </modules>
+
+    <packaging>pom</packaging>
+
+    <properties>
+        <!-- 修改springboot内置的默认版本号 必须改 -->
+        <groovy.version>2.4.20</groovy.version>
+        <!-- 20250410文件上传适配Minio -->
+        <okhttp3.version>4.8.1</okhttp3.version>
+        <!-- 修改springboot内置的默认版本号 修复log4j漏洞 -->
+        <log4j2.version>2.23.1</log4j2.version>
+    </properties>
+
+    <dependencies>
+        <!-- tomcat 换 undertow -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+            <version>2.3.2.RELEASE</version>
+            <exclusions>
+                <exclusion>
+                    <groupId>org.springframework.boot</groupId>
+                    <artifactId>spring-boot-starter-tomcat</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
+
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-undertow</artifactId>
+            <version>2.7.2</version>
+        </dependency>
+    </dependencies>
+
+    <distributionManagement>
+        <repository>
+            <id>nexus-snapshots</id>
+            <name>Nexuss Snapshots Repository</name>
+            <url>
+                http://192.168.58.201:7000/repository/snapshots/
+            </url>
+        </repository>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>Nexuss Snapshots Repository</name>
+            <url>
+                http://192.168.58.201:7000/repository/snapshots/
+            </url>
+        </snapshotRepository>
+    </distributionManagement>
+
+</project>

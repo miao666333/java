@@ -1,0 +1,7 @@
+# 当前Nacos配置是公司测试环境，使用当前环境打包，修改bootstrap.yml里的active为company即可
+
+ofm:
+  nacos:
+    server-addr: 192.168.58.66:8848
+    namespace: OFM-YD-V410-COMPANY
+    group: OFM-YD-V410-COMPANY

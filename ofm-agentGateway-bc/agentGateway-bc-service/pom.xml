@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <artifactId>ofm-agentGateway-bc</artifactId>
+        <groupId>com.gccloud.idc</groupId>
+        <version>4.5.5-yd-SNAPSHOT</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+
+    <artifactId>agentGateway-bc-service</artifactId>
+
+    <properties>
+        <maven.compiler.source>8</maven.compiler.source>
+        <maven.compiler.target>8</maven.compiler.target>
+
+        <!-- 综调基础依赖包 -->
+        <gcversion>4.5.5-yd-SNAPSHOT</gcversion>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.gccloud.idc</groupId>
+            <artifactId>agentGateway-bc-feign-api</artifactId>
+            <version>${project.parent.version}</version>
+        </dependency>
+
+        <!-- 综调 -->
+        <dependency>
+            <groupId>com.gccloud.idc</groupId>
+            <artifactId>security-filter</artifactId>
+            <version>${gcversion}</version>
+            <exclusions>
+                <exclusion>
+                    <groupId>com.gccloud.idc</groupId>
+                    <artifactId>ofm-cache</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
+        <dependency>
+            <groupId>com.gccloud.idc</groupId>
+            <artifactId>ofm-cache</artifactId>
+            <version>${gcversion}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.gccloud.idc</groupId>
+            <artifactId>ofm-dfs</artifactId>
+            <version>${gcversion}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.gccloud.idc</groupId>
+            <artifactId>ofm-mq</artifactId>
+            <version>${gcversion}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.gccloud.idc</groupId>
+            <artifactId>log-client</artifactId>
+            <version>${gcversion}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.gccloud.idc</groupId>
+            <artifactId>common</artifactId>
+            <version>${gcversion}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.gccloud.idc</groupId>
+            <artifactId>ofm-version-console</artifactId>
+            <version>${gcversion}</version>
+        </dependency>
+        <!-- 综调 -->
+
+        <dependency>
+            <groupId>com.github.pagehelper</groupId>
+            <artifactId>pagehelper-spring-boot-starter</artifactId>
+            <version>1.3.0</version>
+        </dependency>
+
+        <dependency>
+            <groupId>org.hibernate</groupId>
+            <artifactId>hibernate-core</artifactId>
+            <version>5.4.18.Final</version>
+        </dependency>
+
+        <!-- ENC 组件密码支持密文 -->
+        <dependency>
+            <groupId>com.github.ulisesbocchio</groupId>
+            <artifactId>jasypt-spring-boot-starter</artifactId>
+            <version>3.0.4</version>
+        </dependency>
+    </dependencies>
+
+</project>

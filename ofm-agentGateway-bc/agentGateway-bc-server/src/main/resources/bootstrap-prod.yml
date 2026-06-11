@@ -1,0 +1,6 @@
+ofm:
+  nacos:
+    server-addr: 192.168.83.99:8848
+    namespace: OFM-YD-V220
+    group: OFM-YD-V220
+

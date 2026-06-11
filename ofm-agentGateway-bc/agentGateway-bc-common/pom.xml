@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <artifactId>ofm-agentGateway-bc</artifactId>
+        <groupId>com.gccloud.idc</groupId>
+        <version>4.5.5-yd-SNAPSHOT</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+
+    <artifactId>agentGateway-bc-common</artifactId>
+
+    <properties>
+        <maven.compiler.source>8</maven.compiler.source>
+        <maven.compiler.target>8</maven.compiler.target>
+
+        <!-- 综调基础包版本 -->
+        <gcversion>4.5.5-yd-SNAPSHOT</gcversion>
+        <!-- 用户中心基础包版本 -->
+        <gc.starter.version>4.5.5-yd-SNAPSHOT</gc.starter.version>
+
+        <lombok.version>1.18.12</lombok.version>
+        <spring-cloud.version>Hoxton.SR8</spring-cloud.version>
+        <spring-cloud-starter-alibaba.version>2.2.5.RELEASE</spring-cloud-starter-alibaba.version>
+    </properties>
+
+    <dependencies>
+        <!-- spring -->
+        <dependency>
+            <groupId>org.springframework.data</groupId>
+            <artifactId>spring-data-elasticsearch</artifactId>
+            <version>4.2.0</version>
+        </dependency>
+        <!-- spring -->
+
+        <!-- 综调 -->
+        <dependency>
+            <groupId>com.gccloud.idc</groupId>
+            <artifactId>common</artifactId>
+            <version>${gcversion}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.gccloud.idc</groupId>
+            <artifactId>security-filter</artifactId>
+            <version>${gcversion}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.gccloud.idc</groupId>
+            <artifactId>ofm-cache</artifactId>
+            <version>${gcversion}</version>
+        </dependency>
+        <!-- 综调 -->
+
+        <!-- 千行 -->
+        <dependency>
+            <groupId>com.gccloud</groupId>
+            <artifactId>gc-starter-mybatis</artifactId>
+            <version>${gc.starter.version}</version>
+        </dependency>
+        <!-- 千行 -->
+
+        <!-- lombok -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>${lombok.version}</version>
+        </dependency>
+        <!-- lombok -->
+
+        <!-- groovy -->
+        <dependency>
+            <groupId>org.codehaus.groovy</groupId>
+            <artifactId>groovy</artifactId>
+            <version>2.4.20</version>
+        </dependency>
+        <dependency>
+            <groupId>org.codehaus.groovy</groupId>
+            <artifactId>groovy-xml</artifactId>
+            <version>2.4.20</version>
+        </dependency>
+        <dependency>
+            <groupId>org.codehaus.groovy</groupId>
+            <artifactId>groovy-json</artifactId>
+            <version>2.4.20</version>
+        </dependency>
+        <dependency>
+            <groupId>org.kohsuke</groupId>
+            <artifactId>groovy-sandbox</artifactId>
+            <version>1.7</version>
+        </dependency>
+        <!-- groovy -->
+
+        <!-- dom4j以及jaxen用来解析xml -->
+        <dependency>
+            <groupId>dom4j</groupId>
+            <artifactId>dom4j</artifactId>
+            <version>1.6.1</version>
+        </dependency>
+        <!-- dom4j以及jaxen用来解析xml -->
+
+        <!-- xquery -->
+        <dependency>
+            <groupId>net.sf.saxon</groupId>
+            <artifactId>saxon</artifactId>
+            <version>8.7</version>
+        </dependency>
+        <dependency>
+            <groupId>net.sf.saxon</groupId>
+            <artifactId>saxon9-xqj</artifactId>
+            <version>1.0</version>
+        </dependency>
+        <!-- xquery -->
+
+        <!-- Swagger -->
+        <dependency>
+            <groupId>io.springfox</groupId>
+            <artifactId>springfox-swagger2</artifactId>
+            <version>2.9.2</version>
+        </dependency>
+        <dependency>
+            <groupId>com.github.xiaoymin</groupId>
+            <artifactId>swagger-bootstrap-ui</artifactId>
+            <version>1.9.6</version>
+        </dependency>
+        <dependency>
+            <groupId>io.swagger</groupId>
+            <artifactId>swagger-annotations</artifactId>
+            <version>1.5.20</version>
+        </dependency>
+        <!-- Swagger -->
+
+        <dependency>
+            <groupId>org.jetbrains</groupId>
+            <artifactId>annotations</artifactId>
+            <version>21.0.1</version>
+        </dependency>
+        <!-- 图片压缩 -->
+        <dependency>
+            <groupId>net.coobird</groupId>
+            <artifactId>thumbnailator</artifactId>
+            <version>0.4.8</version>
+        </dependency>
+
+        <!-- nacos -->
+        <dependency>
+            <groupId>org.springframework.cloud</groupId>
+            <artifactId>spring-cloud-dependencies</artifactId>
+            <version>${spring-cloud.version}</version>
+            <type>pom</type>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.alibaba.cloud</groupId>
+            <artifactId>spring-cloud-starter-alibaba-nacos-discovery</artifactId>
+            <version>${spring-cloud-starter-alibaba.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.alibaba.cloud</groupId>
+            <artifactId>spring-cloud-starter-alibaba-nacos-config</artifactId>
+            <version>${spring-cloud-starter-alibaba.version}</version>
+        </dependency>
+        <!-- nacos 11  -->
+    </dependencies>
+
+</project>
